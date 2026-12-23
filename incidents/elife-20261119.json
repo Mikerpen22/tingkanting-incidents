@@ -1,0 +1,14 @@
+{
+  "id": "elife-20261119",
+  "company": "全國電子",
+  "organisationID": null,
+  "date": "2026-11-19T00:00:00+08:00",
+  "summary": "合作廠商用的系統遭攻擊，部分顧客的個資和交易資料外洩。沒有信用卡和密碼。",
+  "exposed": [
+    "name",
+    "phone",
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://news.tvbs.com.tw/life/4057243"
+}

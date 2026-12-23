@@ -1,0 +1,14 @@
+{
+  "id": "inline-20261201",
+  "company": "inline 訂位",
+  "organisationID": null,
+  "date": "2026-12-01T00:00:00+08:00",
+  "summary": "很多餐廳用它訂位。部分訂位資料被人擅自讀取，大多是今年 2 月以前的。",
+  "exposed": [
+    "name",
+    "phone",
+    "email"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.ithome.com.tw/news/180941"
+}

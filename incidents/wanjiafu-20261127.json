@@ -1,0 +1,12 @@
+{
+  "id": "wanjiafu-20261127",
+  "company": "萬家福、樂家康",
+  "organisationID": null,
+  "date": "2026-11-27T00:00:00+08:00",
+  "summary": "網購系統遭攻擊，部分會員和訂單資料可能外洩。沒有發現信用卡資料外洩。",
+  "exposed": [
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.ithome.com.tw/news/180866"
+}

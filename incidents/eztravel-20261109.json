@@ -1,0 +1,12 @@
+{
+  "id": "eztravel-20261109",
+  "company": "易遊網",
+  "organisationID": "eztravel",
+  "date": "2026-11-09T00:00:00+08:00",
+  "summary": "會員中心遭攻擊，歷史訂單的聯絡資料外洩。",
+  "exposed": [
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.cna.com.tw/news/ahel/202611090202.aspx"
+}

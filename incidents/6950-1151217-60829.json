@@ -1,0 +1,10 @@
+{
+  "id": "6950-1151217-60829",
+  "company": "PressPlay Academy",
+  "organisationID": null,
+  "date": "2026-12-17T00:00:00+08:00",
+  "summary": "服務後台遭攻擊，部分會員的個人資料被人擅自讀取。",
+  "exposed": [],
+  "deniesLeak": false,
+  "source": "https://infosecu.technews.tw/2026/12/17/pressplay-suffered-a-data-breach"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rolex-20261223",
+  "company": "勞力士台灣",
+  "organisationID": null,
+  "date": "2026-12-23T00:00:00+08:00",
+  "summary": "公司系統 12 月上旬遭入侵，部分客人的資料可能被看過。沒有密碼和銀行資料。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email",
+    "nationalID",
+    "photo"
+  ],
+  "deniesLeak": false,
+  "source": "https://fashion.ettoday.net/news/3293273"
+}

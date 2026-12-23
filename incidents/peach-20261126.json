@@ -1,0 +1,15 @@
+{
+  "id": "peach-20261126",
+  "company": "樂桃航空",
+  "organisationID": null,
+  "date": "2026-11-26T00:00:00+08:00",
+  "summary": "外部廠商遭入侵，旅客資料外洩，台灣也有人收到通知。沒有護照和信用卡資料。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email"
+  ],
+  "deniesLeak": false,
+  "source": "https://news.ebc.net.tw/news/world/582741"
+}

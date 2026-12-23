@@ -1,0 +1,10 @@
+{
+  "id": "ikea-20260918",
+  "company": "IKEA",
+  "organisationID": null,
+  "date": "2026-09-18T00:00:00+08:00",
+  "summary": "有顧客收到冒用 IKEA 名義的訊息，說得出姓名、電話、地址和訂單。IKEA 還在查資料從哪裡來。",
+  "exposed": [],
+  "deniesLeak": false,
+  "source": "https://www.ikea.com.tw/zh/anti-fraud-statement"
+}

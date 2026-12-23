@@ -1,0 +1,12 @@
+{
+  "id": "boca-20261112",
+  "company": "外交部領事事務局",
+  "organisationID": null,
+  "date": "2026-11-12T00:00:00+08:00",
+  "summary": "部分網站遭駭，超過 7 萬張護照照片外洩。",
+  "exposed": [
+    "photo"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.cna.com.tw/news/ahel/202611120091.aspx"
+}

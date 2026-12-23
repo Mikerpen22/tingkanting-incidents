@@ -1,0 +1,14 @@
+{
+  "id": "cht-20261130",
+  "company": "中華電信",
+  "organisationID": "cht",
+  "date": "2026-11-30T00:00:00+08:00",
+  "summary": "約 4.6 萬筆往年的抽獎資料，疑似被人擅自讀取。公司說，還沒有證據顯示資料被拿去利用。",
+  "exposed": [
+    "name",
+    "phone",
+    "nationalID"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.cna.com.tw/news/afe/202611300250.aspx"
+}

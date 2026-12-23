@@ -1,0 +1,16 @@
+{
+  "id": "muji-20261030",
+  "company": "無印良品",
+  "organisationID": null,
+  "date": "2026-10-30T00:00:00+08:00",
+  "summary": "網路商店的訂單可能外洩，約 18 萬人。沒有信用卡和密碼，門市也不受影響。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email",
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.ithome.com.tw/news/180124"
+}

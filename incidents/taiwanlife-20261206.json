@@ -1,0 +1,15 @@
+{
+  "id": "taiwanlife-20261206",
+  "company": "台灣人壽",
+  "organisationID": "taiwanlife",
+  "date": "2026-12-04T00:00:00+08:00",
+  "summary": "投保建議書系統遭駭，約 54 萬筆個資外洩。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "nationalID"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.cna.com.tw/news/afe/202612080295.aspx"
+}

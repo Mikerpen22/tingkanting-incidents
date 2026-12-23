@@ -1,0 +1,10 @@
+{
+  "id": "boyo-20261010",
+  "company": "博幼基金會",
+  "organisationID": null,
+  "date": "2026-10-10T00:00:00+08:00",
+  "summary": "外部代管的系統遭入侵，捐款資料被人讀取。",
+  "exposed": [],
+  "deniesLeak": false,
+  "source": "https://news.ltn.com.tw/news/society/breakingnews/5639878"
+}

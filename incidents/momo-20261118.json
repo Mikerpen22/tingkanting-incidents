@@ -1,0 +1,12 @@
+{
+  "id": "momo-20261118",
+  "company": "momo 購物網",
+  "organisationID": "momo",
+  "date": "2026-11-18T00:00:00+08:00",
+  "summary": "「mo店+」的部分出貨資料被人擅自讀取，公司通知約 35 萬人小心詐騙。沒有密碼和信用卡資料。",
+  "exposed": [
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://finance.ettoday.net/news/3275190"
+}

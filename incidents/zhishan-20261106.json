@@ -1,0 +1,10 @@
+{
+  "id": "zhishan-20261106",
+  "company": "至善基金會",
+  "organisationID": null,
+  "date": "2026-11-06T00:00:00+08:00",
+  "summary": "新系統測試時疑似遭入侵，部分資料被人拿走。沒發現銀行帳號和信用卡外洩。",
+  "exposed": [],
+  "deniesLeak": false,
+  "source": "https://www.zhi-shan.org/article/12/3689"
+}

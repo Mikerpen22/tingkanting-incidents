@@ -1,0 +1,16 @@
+{
+  "id": "phoenix-20261116",
+  "company": "鳳凰旅遊",
+  "organisationID": null,
+  "date": "2026-11-16T00:00:00+08:00",
+  "summary": "系統遭入侵，部分旅客的訂單資料疑似外洩。已經有人冒用它的名義詐騙。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email",
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.ithome.com.tw/news/180684"
+}

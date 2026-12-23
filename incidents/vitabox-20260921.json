@@ -1,0 +1,15 @@
+{
+  "id": "vitabox-20260921",
+  "company": "VITABOX",
+  "organisationID": null,
+  "date": "2026-09-21T00:00:00+08:00",
+  "summary": "有人拿客人的訂購資料寄詐騙信。沒有完整信用卡卡號。",
+  "exposed": [
+    "name",
+    "phone",
+    "email",
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://shop.vitabox.com.tw/about/anti-fraud"
+}

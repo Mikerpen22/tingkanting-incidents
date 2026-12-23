@@ -1,0 +1,10 @@
+{
+  "id": "mos-20261127",
+  "company": "摩斯漢堡",
+  "organisationID": null,
+  "date": "2026-11-27T00:00:00+08:00",
+  "summary": "系統遭攻擊，會員資料被人擅自讀取。沒有信用卡卡號和身分證字號。",
+  "exposed": [],
+  "deniesLeak": false,
+  "source": "https://www.ettoday.net/news/20261128/3279866.htm"
+}

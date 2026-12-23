@@ -1,0 +1,15 @@
+{
+  "id": "dintaifung-20261108",
+  "company": "鼎泰豐購物網",
+  "organisationID": null,
+  "date": "2026-11-08T00:00:00+08:00",
+  "summary": "有人用客人的訂購資料寄詐騙信，個資可能外洩。沒有信用卡和密碼。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email"
+  ],
+  "deniesLeak": false,
+  "source": "https://money.udn.com/money/story/5612/9877444"
+}

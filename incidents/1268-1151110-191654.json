@@ -1,0 +1,12 @@
+{
+  "id": "1268-1151110-191654",
+  "company": "漢來美食",
+  "organisationID": null,
+  "date": "2026-11-10T00:00:00+08:00",
+  "summary": "線上商城的系統廠商遭入侵，部分客人的訂單資料受影響。",
+  "exposed": [
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+}

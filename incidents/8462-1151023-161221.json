@@ -1,0 +1,12 @@
+{
+  "id": "8462-1151023-161221",
+  "company": "健身工廠網路商店",
+  "organisationID": null,
+  "date": "2026-10-23T00:00:00+08:00",
+  "summary": "商店的系統廠商遭攻擊，有會員收到內容和訂單有關的可疑信件。",
+  "exposed": [
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+}

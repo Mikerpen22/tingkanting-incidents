@@ -1,0 +1,15 @@
+{
+  "id": "ccw-20261112",
+  "company": "公督盟",
+  "organisationID": null,
+  "date": "2026-11-12T00:00:00+08:00",
+  "summary": "捐款資料庫被人複製，捐款人的資料可能外洩。沒有信用卡資料。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.cna.com.tw/news/aipl/202611120334.aspx"
+}

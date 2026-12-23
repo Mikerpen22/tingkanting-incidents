@@ -1,0 +1,15 @@
+{
+  "id": "cpbl-tickets-20261214",
+  "company": "職棒售票網",
+  "organisationID": null,
+  "date": "2026-12-14T00:00:00+08:00",
+  "summary": "中信兄弟、富邦悍將、味全龍的售票網遭駭，部分會員資料外洩。沒有信用卡資料。",
+  "exposed": [
+    "name",
+    "address",
+    "email",
+    "nationalID"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.knews.com.tw/news/0A63774BB7D5DEF6AC0F4523C8FEB5E4"
+}

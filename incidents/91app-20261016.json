@@ -1,0 +1,16 @@
+{
+  "id": "91app-20261016",
+  "company": "91APP",
+  "organisationID": "91app",
+  "date": "2026-10-16T00:00:00+08:00",
+  "summary": "1,329 個品牌的網路商店都用這個系統，最多約 480 萬人的訂單資料可能外洩。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email",
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.cna.com.tw/news/afe/202610290355.aspx"
+}

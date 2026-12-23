@@ -1,0 +1,14 @@
+{
+  "id": "skm-20261022",
+  "company": "新光三越",
+  "organisationID": null,
+  "date": "2026-10-22T00:00:00+08:00",
+  "summary": "約 2 萬名宅配客人的資料可能外洩。",
+  "exposed": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.cna.com.tw/news/ahel/202610220369.aspx"
+}

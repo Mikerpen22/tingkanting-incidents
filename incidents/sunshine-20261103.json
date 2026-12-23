@@ -1,0 +1,13 @@
+{
+  "id": "sunshine-20261103",
+  "company": "陽光基金會",
+  "organisationID": null,
+  "date": "2026-11-03T00:00:00+08:00",
+  "summary": "部分捐款人的捐款資料被偷，有人拿去寄假的信和簡訊。",
+  "exposed": [
+    "name",
+    "phone"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.sunshine.org.tw/news/announce/news20261103"
+}

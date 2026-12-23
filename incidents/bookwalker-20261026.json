@@ -1,0 +1,14 @@
+{
+  "id": "bookwalker-20261026",
+  "company": "BOOK☆WALKER 台灣",
+  "organisationID": null,
+  "date": "2026-10-26T00:00:00+08:00",
+  "summary": "會員的信箱和交易紀錄被偷，還有少數電話號碼。沒有信用卡資料。",
+  "exposed": [
+    "phone",
+    "email",
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.4gamers.com.tw/news/detail/82867/taiwan-book-walker-announces-it-was-hacked"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "yjs-20261030",
+  "company": "裕珍馨",
+  "organisationID": null,
+  "date": "2026-10-30T00:00:00+08:00",
+  "summary": "官網遭攻擊，2024 到 2026 年的部分訂單外洩。沒有信用卡和密碼。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email",
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.mirrordaily.news/story/95608"
+}

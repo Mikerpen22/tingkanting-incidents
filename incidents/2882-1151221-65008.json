@@ -1,0 +1,10 @@
+{
+  "id": "2882-1151221-65008",
+  "company": "國泰世華銀行",
+  "organisationID": "cathaybk",
+  "date": "2026-12-21T00:00:00+08:00",
+  "summary": "網路銀行和智能助理遭駭客攻擊，有人沒登入也收到驗證碼。銀行說已經擋下。",
+  "exposed": [],
+  "deniesLeak": true,
+  "source": "https://www.cna.com.tw/news/afe/202612210020.aspx"
+}

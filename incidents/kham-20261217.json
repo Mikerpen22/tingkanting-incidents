@@ -1,0 +1,10 @@
+{
+  "id": "kham-20261217",
+  "company": "寬宏售票",
+  "organisationID": null,
+  "date": "2026-12-17T00:00:00+08:00",
+  "summary": "會員資料疑似被人擅自讀取，會員密碼已重設。沒有信用卡資料。",
+  "exposed": [],
+  "deniesLeak": false,
+  "source": "https://www.ithome.com.tw/news/181460"
+}

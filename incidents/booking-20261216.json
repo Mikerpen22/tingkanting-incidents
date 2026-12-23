@@ -1,0 +1,10 @@
+{
+  "id": "booking-20261216",
+  "company": "Booking.com",
+  "organisationID": null,
+  "date": "2026-12-16T00:00:00+08:00",
+  "summary": "幫它驗證身分的外部廠商遭入侵，客人上傳的證件資料和照片可能外洩。",
+  "exposed": [],
+  "deniesLeak": false,
+  "source": "https://www.malwarebytes.com/blog/news/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "koryu-20261202",
+  "company": "日本台灣交流協會",
+  "organisationID": null,
+  "date": "2026-12-02T00:00:00+08:00",
+  "summary": "用過圖書室或網站「聯繫我們」的人，約 5 萬筆資料外洩。有些還包括地址和身分證字號。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email",
+    "nationalID"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.ithome.com.tw/news/180954"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "relove-20261124",
+  "company": "Relove",
+  "organisationID": null,
+  "date": "2026-11-24T00:00:00+08:00",
+  "summary": "出貨系統遭入侵，部分訂單的收件資料可能外洩。沒有完整信用卡卡號和密碼。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.ithome.com.tw/news/180755"
+}

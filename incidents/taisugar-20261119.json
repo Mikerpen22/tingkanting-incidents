@@ -1,0 +1,12 @@
+{
+  "id": "taisugar-20261119",
+  "company": "台糖健康易購網",
+  "organisationID": null,
+  "date": "2026-11-19T00:00:00+08:00",
+  "summary": "疑似遭入侵，部分會員的帳號和信箱被拿去寄「定期購」詐騙信。",
+  "exposed": [
+    "email"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.ey.gov.tw/Page/88F151FFCE5C741E/273c636b-6648-4b29-b9b8-7b3328227115"
+}

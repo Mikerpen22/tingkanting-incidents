@@ -1,0 +1,15 @@
+{
+  "id": "ots-20261028",
+  "company": "OTS 沖繩租車",
+  "organisationID": null,
+  "date": "2026-10-28T00:00:00+08:00",
+  "summary": "網站遭攻擊，超過 73 萬人的資料被偷，台灣也有人收到通知。沒有信用卡資料。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email"
+  ],
+  "deniesLeak": false,
+  "source": "https://news.tvbs.com.tw/life/4042548"
+}

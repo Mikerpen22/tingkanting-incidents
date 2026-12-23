@@ -1,0 +1,12 @@
+{
+  "id": "matthew-20261121",
+  "company": "馬修嚴選",
+  "organisationID": null,
+  "date": "2026-11-21T00:00:00+08:00",
+  "summary": "官網部分會員的聯絡和訂單資料被人擅自讀取。沒有信用卡資料。",
+  "exposed": [
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.ettoday.net/news/20261129/3280546.htm"
+}

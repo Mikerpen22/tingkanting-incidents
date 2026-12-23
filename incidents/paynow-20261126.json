@@ -1,0 +1,16 @@
+{
+  "id": "paynow-20261126",
+  "company": "PayNow 電子發票",
+  "organisationID": null,
+  "date": "2026-11-26T00:00:00+08:00",
+  "summary": "約 500 家商店用它開發票，約 281 萬張發票的資料被人拿走。沒有信用卡卡號。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email",
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.ithome.com.tw/news/180833"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "sinopac-20261103",
+  "company": "永豐銀行",
+  "organisationID": "sinopac",
+  "date": "2026-11-03T00:00:00+08:00",
+  "summary": "新網銀遭駭，418 位客戶的錢被轉走，共 4,176 萬元。銀行已全數退還。",
+  "exposed": [],
+  "deniesLeak": true,
+  "source": "https://www.cna.com.tw/news/afe/202611040331.aspx"
+}

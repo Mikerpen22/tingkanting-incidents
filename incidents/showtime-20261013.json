@@ -1,0 +1,15 @@
+{
+  "id": "showtime-20261013",
+  "company": "秀泰影城",
+  "organisationID": null,
+  "date": "2026-10-13T00:00:00+08:00",
+  "summary": "部分訂單被人擅自讀取，有人拿去寄假通知信、假冒 LINE 客服。",
+  "exposed": [
+    "name",
+    "phone",
+    "email",
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://www.knews.com.tw/news/8F4CE9C69C8BE9237037F433F5721DDE"
+}

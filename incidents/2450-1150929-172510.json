@@ -1,0 +1,12 @@
+{
+  "id": "2450-1150929-172510",
+  "company": "神腦",
+  "organisationID": null,
+  "date": "2026-09-29T00:00:00+08:00",
+  "summary": "伺服器遭攻擊，部分訂單資料被拿走。",
+  "exposed": [
+    "order"
+  ],
+  "deniesLeak": false,
+  "source": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+}

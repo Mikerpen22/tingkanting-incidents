@@ -1,0 +1,15 @@
+{
+  "id": "tcat-20261124",
+  "company": "黑貓宅急便",
+  "organisationID": "tcat",
+  "date": "2026-11-24T00:00:00+08:00",
+  "summary": "外部廠商的系統遭入侵，在官網預約寄件的人資料外洩。",
+  "exposed": [
+    "name",
+    "phone",
+    "address",
+    "email"
+  ],
+  "deniesLeak": false,
+  "source": "https://ec.ltn.com.tw/article/breakingnews/5652094"
+}

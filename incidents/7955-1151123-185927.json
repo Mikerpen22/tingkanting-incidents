@@ -1,0 +1,10 @@
+{
+  "id": "7955-1151123-185927",
+  "company": "車麗屋",
+  "organisationID": null,
+  "date": "2026-11-21T00:00:00+08:00",
+  "summary": "購物網站遭入侵，部分會員資料疑似被人拿去寄詐騙信和簡訊。",
+  "exposed": [],
+  "deniesLeak": false,
+  "source": "https://mops.twse.com.tw/mops/#/web/t05sr01_1"
+}
