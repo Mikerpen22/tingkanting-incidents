@@ -1,0 +1,15 @@
+{
+ "id": "access-20261015",
+ "company": "CROS",
+ "organisationID": null,
+ "date": "2026-10-15T00:00:00+08:00",
+ "summary": "跨境電商支援服務CROS遭駭，合作業者顧客的姓名、電話、住址、電子郵件、訂單和部分信用卡資料外洩。",
+ "exposed": ["name", "phone", "address", "email", "order", "card"],
+ "deniesLeak": false,
+ "source": "https://news.tvbs.com.tw/world/4037044",
+ "proof": [
+  "台灣網購族注意！日本軟體開發公司ACCESS昨（15）日宣布，旗下台灣子公司ACCESS AP TAIWAN提供的跨境電商支援服務「CROS」遭到駭客入侵，導致15萬5280筆顧客ID及23萬1998筆訂單ID相關資料外洩，甚至波及1305個帳戶的信用卡資訊，其中4個帳戶連信用卡安全碼都遭竊。",
+  "ACCESS指出，這起事件造成15萬5280筆顧客ID，以及23萬1998筆訂單ID相關資料外洩，涉及顧客姓名、電話號碼、住址、電子郵件及訂單資訊。",
+  "受影響的服務涵蓋台灣、香港、澳門及新加坡。"
+ ]
+}
