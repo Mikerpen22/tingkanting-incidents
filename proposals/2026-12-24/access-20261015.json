@@ -3,7 +3,7 @@
  "company": "CROS",
  "organisationID": null,
  "date": "2026-10-15T00:00:00+08:00",
- "summary": "跨境電商支援服務CROS遭駭，合作業者顧客的姓名、電話、住址、電子郵件、訂單和部分信用卡資料外洩。",
+ "summary": "網路商店用它管理跨境訂單。系統遭駭，台灣、香港等地的顧客資料外洩，其中 1,305 個帳戶連信用卡卡號也外洩。",
  "exposed": ["name", "phone", "address", "email", "order", "card"],
  "deniesLeak": false,
  "source": "https://news.tvbs.com.tw/world/4037044",
