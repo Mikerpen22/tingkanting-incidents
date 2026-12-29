@@ -1,0 +1,15 @@
+{
+ "id": "mydata-20261229",
+ "company": "MyData",
+ "organisationID": null,
+ "date": "2026-12-29T00:00:00+08:00",
+ "summary": "駭客繞過數發部MyData的身分驗證，約45萬8986戶的戶籍和身分證資料可能遭不當下載。",
+ "exposed": [
+  "nationalID"
+ ],
+ "deniesLeak": false,
+ "source": "https://www.ithome.com.tw/news/181788",
+ "proof": [
+  "數發部今天（12/29）公布個人化資料自主運用平臺（MyData）重大資安事件，研判駭客利用AI工具繞過MyData身分驗證機制，透過與內政部戶政系統介接的應用程式介面（API），以少量、多次的方式取得戶籍及國民身分證相關資料，經判斷可能有45萬8,986戶的資料遭不當下載。"
+ ]
+}
